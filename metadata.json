@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Garden & Chat Assistant",
+  "description": "An AI-powered assistant to help you identify plants from photos and get care instructions, alongside a general-purpose chatbot for your questions.",
+  "requestFramePermissions": []
+}
